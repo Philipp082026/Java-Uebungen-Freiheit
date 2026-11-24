@@ -33,5 +33,4 @@ public class Adresse {
 	public String getWohnort() {
 		return this.wohnort;
 	}
-	
 }
